@@ -1,60 +1,54 @@
-# CodeIgniter 4 Framework
+Markdown
+# 🗺️ Web SIG Pemetaan Lokasi Laundry Sekitar POLMED & USU
 
-## What is CodeIgniter?
+Aplikasi Web Sistem Informasi Geografis (SIG) ini dikembangkan untuk memetakan, mencari, dan memberikan rekomendasi lokasi tempat laundry di sekitar area kampus Politeknik Negeri Medan (POLMED) dan Universitas Sumatera Utara (USU). Projek ini dibuat untuk memenuhi tugas mata kuliah Sistem Informasi Geografis.
 
-CodeIgniter is a PHP full-stack web framework that is light, fast, flexible and secure.
-More information can be found at the [official site](https://codeigniter.com).
+---
 
-This repository holds the distributable version of the framework.
-It has been built from the
-[development repository](https://github.com/codeigniter4/CodeIgniter4).
+## 👤 Identitas Pengembang
+* **Nama:** Brema Perwiranta Sembiring
+* **NIM:** 2305181039
+* **Kelas:** TRPL 6C
+* **Program Studi:** Teknologi Rekayasa Perangkat Lunak (TRPL)
+* **Institusi:** Politeknik Negeri Medan
 
-More information about the plans for version 4 can be found in [CodeIgniter 4](https://forum.codeigniter.com/forumdisplay.php?fid=28) on the forums.
+---
 
-You can read the [user guide](https://codeigniter.com/user_guide/)
-corresponding to the latest version of the framework.
+## 🚀 Fitur Utama
 
-## Important Change with index.php
+### 🌍 Sisi Pengunjung (Public)
+* **Peta Interaktif (Leaflet.js):** Visualisasi penyebaran titik lokasi laundry di sekitar area POLMED & USU menggunakan base-map OpenStreetMap.
+* **Master Filter Dinamis:** Fitur pencarian lokasi secara *real-time* berdasarkan pencarian Nama Laundry, batas Tarif Maksimal per Kg, dan Rating Minimal.
+* **Side-Panel Detail:** Menampilkan informasi ringkas (deskripsi, alamat, harga) serta daftar ulasan tanpa perlu memuat ulang halaman.
+* **Grid Daftar Laundry:** Tampilan list berbentuk kartu kisi (box grid) yang menyajikan nama dan foto laundry di bawah menu filter.
+* **Sistem Ulasan & Rating:** Pengunjung dapat memberikan rating bintang dan komentar langsung pada laundry terkait.
+* **Rute Google Maps:** Integrasi tombol navigasi penunjuk arah langsung yang membuka koordinat di Google Maps.
 
-`index.php` is no longer in the root of the project! It has been moved inside the *public* folder,
-for better security and separation of components.
+### 🔒 Sisi Admin
+* **Sistem Otentikasi:** Fitur login aman untuk masuk ke panel manajemen.
+* **Dashboard Statistik:** Menampilkan total laundry terdaftar, rata-rata rating keseluruhan, dan harga terendah dari database secara otomatis.
+* **Manajemen Data (CRUD):** Fitur lengkap untuk menambah, melihat, mengedit, dan menghapus lokasi laundry serta mengunggah gambar.
 
-This means that you should configure your web server to "point" to your project's *public* folder, and
-not to the project root. A better practice would be to configure a virtual host to point there. A poor practice would be to point your web server to the project root and expect to enter *public/...*, as the rest of your logic and the
-framework are exposed.
+---
 
-**Please** read the user guide for a better explanation of how CI4 works!
+## 🛠️ Teknologi yang Digunakan
 
-## Repository Management
+* **Framework PHP:** CodeIgniter 4.6.3
+* **Database:** PostgreSQL
+* **Mapping Library:** Leaflet.js
+* **Frontend UI:** HTML5, CSS3, Vanilla JavaScript, FontAwesome 6
 
-We use GitHub issues, in our main repository, to track **BUGS** and to track approved **DEVELOPMENT** work packages.
-We use our [forum](http://forum.codeigniter.com) to provide SUPPORT and to discuss
-FEATURE REQUESTS.
+---
 
-This repository is a "distribution" one, built by our release preparation script.
-Problems with it can be raised on our forum, or as issues in the main repository.
+## 💻 Cara Menjalankan Projek di Lokal
 
-## Contributing
+### 1. Prasyarat
+Pastikan komputer Anda sudah terinstal:
+* PHP >= 8.1
+* Composer
+* PostgreSQL (atau ekstensi pgsql di XAMPP sudah aktif)
 
-We welcome contributions from the community.
-
-Please read the [*Contributing to CodeIgniter*](https://github.com/codeigniter4/CodeIgniter4/blob/develop/CONTRIBUTING.md) section in the development repository.
-
-## Server Requirements
-
-PHP version 8.1 or higher is required, with the following extensions installed:
-
-- [intl](http://php.net/manual/en/intl.requirements.php)
-- [mbstring](http://php.net/manual/en/mbstring.installation.php)
-
-> [!WARNING]
-> - The end of life date for PHP 7.4 was November 28, 2022.
-> - The end of life date for PHP 8.0 was November 26, 2023.
-> - If you are still using PHP 7.4 or 8.0, you should upgrade immediately.
-> - The end of life date for PHP 8.1 will be December 31, 2025.
-
-Additionally, make sure that the following extensions are enabled in your PHP:
-
-- json (enabled by default - don't turn it off)
-- [mysqlnd](http://php.net/manual/en/mysqlnd.install.php) if you plan to use MySQL
-- [libcurl](http://php.net/manual/en/curl.requirements.php) if you plan to use the HTTP\CURLRequest library
+### 2. Kloning Repositori
+```bash
+git clone [https://github.com/USERNAME_KAMU/sig-pemetaan-laundry-polmed-usu.git](https://github.com/USERNAME_KAMU/sig-pemetaan-laundry-polmed-usu.git)
+cd sig-pemetaan-laundry-polmed-usu
